@@ -6,7 +6,7 @@ a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline;co
 nav{position:sticky;top:0;z-index:10;background:rgba(16,19,26,.95);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
 .nav-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{font-size:1.2rem;font-weight:800;letter-spacing:.04em;color:#fff}.logo span{color:var(--accent)}
-.nav-links{display:flex;gap:24px;align-items:center}.nav-links a{color:var(--muted);font-weight:600}.nav-links a.active,.nav-links a:hover{color:#fff}
+.nav-links{display:flex;gap:24px;align-items:center}.nav-links a{color:var(--muted);font-size:1rem;font-weight:600}.nav-links a.active,.nav-links a:hover{color:#fff}
 .menu-toggle{display:none;background:var(--surface2);border:1px solid var(--line);color:#fff;padding:9px 12px;border-radius:8px}
 .hero{padding:94px 0 78px;background:radial-gradient(ellipse at 80% 10%,#343d70 0,transparent 42%),linear-gradient(135deg,#151b2a,#10131a 65%)}
 .eyebrow{color:var(--accent2);text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700}
@@ -86,4 +86,52 @@ form{display:grid;gap:16px}label{font-weight:700}input,textarea{width:100%;margi
   margin: 0 0 1.5rem;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+/* Match the light palette of the main portfolio pages. */
+.store-page {
+  --bg: #fff;
+  --surface: #fff;
+  --surface2: #f1f5f9;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0f172a;
+  --accent2: #1d4ed8;
+  --line: #cbd5e1;
+  --border: var(--line);
+  --panel: var(--surface);
+}
+
+.store-page nav,
+.store-page .nav-links {
+  background: var(--bg);
+}
+
+.store-page .logo,
+.store-page .nav-links a.active,
+.store-page .nav-links a:hover,
+.store-page .menu-toggle {
+  color: var(--text);
+}
+
+.store-page .logo span,
+.store-page a:hover {
+  color: var(--accent2);
+}
+
+.store-page .hero {
+  padding: clamp(2.75rem, 5vw, 4rem) 0;
+}
+
+.store-page .hero,
+.store-page .book-card > a:first-child {
+  background: var(--surface2);
+}
+
+.store-page .button {
+  color: #fff;
+}
+
+.store-page .button:hover {
+  background: #1e293b;
 }
