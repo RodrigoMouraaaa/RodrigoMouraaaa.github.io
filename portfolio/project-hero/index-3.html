@@ -61,7 +61,13 @@
     }
 
     .hero-split-fill .hero-split-media {
-        @apply relative aspect-[4/3] max-lg:order-first lg:aspect-auto;
+        @apply relative aspect-[4/3] max-lg:order-first max-lg:w-full max-lg:self-start lg:aspect-auto;
+    }
+
+    @media (width < 64rem) {
+        .hero-split-fill.hero-min-height {
+            min-height: 0;
+        }
     }
 
     .hero-split-fill .hero-split-image {
